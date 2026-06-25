@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Simple SVG served as .ico to avoid 404 during dev; browser will still request but file exists -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" fill="#10232b"/>
+  <text x="50" y="58" font-size="56" text-anchor="middle" fill="#88efc6" font-family="sans-serif">⚡</text>
+</svg>

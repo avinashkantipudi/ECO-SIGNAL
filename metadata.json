@@ -1,0 +1,5 @@
+{
+  "name": "EcoSignal: MARL Traffic Control",
+  "description": "A simulation dashboard demonstrating Multi-Agent Reinforcement Learning for urban emission reduction. Visualizes traffic flow, CO2 levels, and AI decision-making logic.",
+  "requestFramePermissions": []
+}
